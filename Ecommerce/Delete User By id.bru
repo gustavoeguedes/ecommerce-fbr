@@ -1,0 +1,25 @@
+meta {
+  name: Delete User By id
+  type: http
+  seq: 4
+}
+
+delete {
+  url: http://localhost:8080/users/4c348e2e-4924-471c-bb0a-f17cfb7e56ea
+  body: none
+  auth: inherit
+}
+
+body:json {
+  {
+    "fullName": "Gustavo",
+    "address": "Rua",
+    "number": "10",
+    "complement": "rua de baixo"
+  }
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}
